@@ -28,9 +28,9 @@ It receives that computer's screen image and pointer shape, and shows them only 
 
 ## Information we do not collect
 
-We do not collect analytics, use advertising, use crash-reporting services, check for updates, or share any data with third parties. The app makes no network connections other than the one to the computer you connect to.
+We do not collect analytics, use advertising, use crash-reporting services, check for updates, or share any data with third parties. Apart from the computer you connect to, the app only asks Windows for its Microsoft Store licence (to know whether the free trial is running or the app has been bought).
 
-The app is distributed through the Microsoft Store. Microsoft may collect information about downloads, purchases and app crashes under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement), and may share anonymous, combined statistics (such as install counts and crash reports) with us as the publisher. We use these only to improve the app.
+The app is distributed through the Microsoft Store, which handles the free trial and purchases; we never receive your payment details. Microsoft may collect information about downloads, purchases and app crashes under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement), and may share anonymous, combined statistics (such as install counts and crash reports) with us as the publisher. We use these only to improve the app.
 
 ## Data security
 
